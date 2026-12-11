@@ -56,3 +56,39 @@
 - [ ] Build, TypeScript, lint, and available tests pass.
 - [ ] `AI_AUDIT.md` completed.
 - [ ] At least 11 meaningful commits created.
+
+
+
+## Exercise 0.1 – Authentication
+
+- [x] Initialize React 19 and Vite.
+- [x] Configure strict TypeScript.
+- [x] Replace legacy React rendering with createRoot.
+- [x] Configure Firebase modular SDK.
+- [x] Define Zod authentication schemas.
+- [x] Implement authentication state hook.
+- [x] Implement accessible login and registration dialog.
+- [x] Use native form submission.
+- [x] Configure environment variable examples.
+
+## Exercise 0.2 – Social Feed
+
+- [x] Define Post schema and TypeScript type.
+- [x] Implement native FormData upload service.
+- [x] Implement Post Composer.
+- [x] Implement semantic Post Card.
+- [x] Implement Social Feed.
+- [x] Implement Pusher real-time subscription.
+- [x] Implement delta updates and duplicate prevention.
+- [x] Implement Pusher cleanup.
+- [x] Implement unit tests for post merging.
+
+## Final Verification
+
+- [ ] Production build passes.
+- [ ] Oxlint passes.
+- [ ] Unit tests pass.
+- [ ] Git working tree is clean.
+- [ ] Firebase runtime integration verified.
+- [ ] Pusher runtime integration verified.
+- [ ] Backend upload integration verified.
